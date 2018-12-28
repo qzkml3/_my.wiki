@@ -1,5 +1,6 @@
 [[HOME]]
++ [[Structure]]
 + [[CSS]]
-  + [[child]]
+  - [[child]]
 + [[JS]]
 + [[PHP]]

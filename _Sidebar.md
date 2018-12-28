@@ -1,4 +1,4 @@
-[[HOME]]
+[[BWM (Boulder Website Maker)]]
 + [[Structure]]
 + [[CSS]]
   - [[child]]
